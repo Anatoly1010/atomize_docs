@@ -355,9 +355,10 @@ The buttons in each plot header control its view:
 | **? (Mouse actions)** | Lists all mouse actions of the plot. |
 | **Move** | While pressed, a plain left-drag moves the active curve (1D plots). |
 | **Scale** | While pressed, a plain left-drag scales the active curve vertically (1D plots). |
+| **Normalize** | Matches the other curves to the active one, or brings all curves to the height 0…1 if none is active (1D plots). See [Graph docks](functions/plotting_functions/index.md#graph-docks-mouse-keyboard). |
 | **Ruler** | While pressed, a plain left-drag draws the ruler. Switching it off removes the ruler. |
 
-Only one of **Move**, **Scale** and **Ruler** can be pressed at a time; press it again to return to zooming. In a narrow plot they are shortened to **M**, **S** and **R**.
+Only one of **Move**, **Scale** and **Ruler** can be pressed at a time; press it again to return to zooming. In a narrow plot they are shortened to **M**, **S** and **R**, and **Normalize** to **N**.
 
 For 2D image plots, the graph right-click **Colormap** menu selects the colour map and
 levelling — **Default** (standard auto-levels) or the opt-in **Auto** / **Bipolar** /
@@ -371,7 +372,7 @@ The graph docks have the following additional features:
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Delete**        | Middle-click a curve name in the legend to remove it from the graph                                                                                                                                                                                                                                                                                                                                             |
 | **Active Curve** | Left-click a curve, or its name in the legend, to make it active: it goes to the top layer and its name is highlighted. Click the highlighted name to have no active curve |
-| **Curve Menu** | Right-click a curve name in the legend: **Bring to front**, **Reset shift and scale**, **Hide**, **Delete** |
+| **Curve Menu** | Right-click a curve name in the legend: **Bring to front**, **Normalize to 0…1**, **Unpair** (only for a pair), **Reset shift and scale**, **Hide**, **Delete** |
 | **Hide** | Left-click the line next to a curve name in the legend to hide or show the curve |
 | **Shift** | Hold `Alt` and drag anywhere in the plot to shift the active curve vertically or horizontally. With no active curve, drag the curve itself |
 | **Scale** | Hold `Ctrl` and drag anywhere in the plot to scale the active curve vertically. With no active curve, drag the curve itself |
